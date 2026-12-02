@@ -1,0 +1,12 @@
+[
+  {"label": "¿Cuántos años tienes?", "placeholder": "Ej: 18", "style": "short", "max_length": 3, "required": true},
+  {"label": "Tu nombre/ID de Steam o Epic", "placeholder": "Para añadirte a la whitelist", "style": "short", "max_length": 100, "required": true},
+  {"label": "¿Cuántas horas tienes en ARK?", "placeholder": "Aproximadamente", "style": "short", "max_length": 50, "required": true},
+  {"label": "¿Has jugado en otros servidores? ¿Cuáles?", "placeholder": "Y por qué los dejaste", "style": "long", "max_length": 500, "required": true},
+  {"label": "¿Cómo nos has conocido?", "placeholder": "Amigo, TikTok, Discord...", "style": "short", "max_length": 100, "required": true},
+  {"label": "¿Juegas solo o con tribu?", "placeholder": "Si vienes con gente, di quiénes", "style": "short", "max_length": 200, "required": true},
+  {"label": "Estilo de juego (PvP, PvE, crafteo...)", "placeholder": "Cuéntanos cómo juegas", "style": "long", "max_length": 400, "required": true},
+  {"label": "¿Qué harías si ves a alguien usando hacks?", "placeholder": "Responde con sinceridad", "style": "long", "max_length": 400, "required": true},
+  {"label": "¿Has leído y aceptas las normas?", "placeholder": "Sí / No", "style": "short", "max_length": 10, "required": true},
+  {"label": "¿Algo más que quieras contarnos?", "placeholder": "Opcional", "style": "long", "max_length": 500, "required": false}
+]
